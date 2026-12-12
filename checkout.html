@@ -99,7 +99,7 @@ el('form').onsubmit=async e=>{e.preventDefault();if(busy||confirmed)return;if(!c
  el('review-result').textContent='訂單送出中，請勿關閉頁面…';const receipt=await api(body);if(typeof receipt.order_number!=='string')throw Error('尚未確認訂單結果，請重試');confirmed=true;cart.clear();saveCart();
  el('review-result').textContent='訂單已建立！訂單編號：'+receipt.order_number+'。應付 '+money(receipt.total_cents)+'。請加入官方 LINE 並回傳此訂單編號，確認配送／自取日期與訂單。匯款或 LINE Pay 完成後，也請回傳付款截圖，由店家核款。';el('review').textContent='訂單已建立';el('review-result').scrollIntoView({behavior:'smooth',block:'center'});document.querySelectorAll('input,select,textarea,button').forEach(x=>x.disabled=true);
  }catch(err){el('review-result').textContent=(err.name==='TimeoutError'?'回應逾時，訂單可能已送達。請按原按鈕重試確認，勿重新填單。':err.message)+'；也可透過官方 LINE 聯繫。';}finally{busy=false;if(!confirmed)el('review').disabled=false}};
-document.querySelectorAll('[data-checkout]').forEach(button=>button.addEventListener('click',()=>{if(busy||confirmed)return;if(!cart.size){el('cart-message').textContent='購物車還沒有商品，請先選擇商品並加入購物車。';el('picker').focus();return;}saveCart();el('form').scrollIntoView({behavior:'smooth',block:'start'});}));
+document.querySelectorAll('[data-checkout]').forEach(button=>button.addEventListener('click',()=>{if(busy||confirmed)return;if(!cart.size){el('cart-message').textContent='購物車還沒有商品，請先選擇商品並加入購物車。';el('picker').focus();return;}saveCart();el('form').requestSubmit();}));
 render();paymentInfo();
 
 </script></html>
