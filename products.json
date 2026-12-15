@@ -868,9 +868,13 @@
     "category": "海鮮｜貝類",
     "spec": "20P／袋",
     "price": "350",
-    "image": "images/d2c7c723-3694-4c6a-a75b-272a2522131c.jpg",
+    "image": "images/dfe4a66c-e95e-447d-b553-8e16399df34b.jpg",
     "images": [
-      "images/bc907f83-2d30-4225-a79f-8ee1b59dff9d.jpg"
+      "images/bc907f83-2d30-4225-a79f-8ee1b59dff9d.jpg",
+      "images/36435529-fc28-4f0b-938f-107493c90d21.jpg",
+      "images/901bd123-c67a-4474-bcb4-f2e39ce8bf11.jpg",
+      "images/45d797e5-4f2a-492a-a5e4-015c3054a660.jpg",
+      "images/aad86b6f-e021-49ae-8121-c1311927168d.jpg"
     ],
     "sold_out": false
   },
@@ -1233,13 +1237,13 @@
     "name": "半殼扇貝",
     "category": "海鮮｜貝類",
     "spec": "5顆／袋 ",
-    "price": "",
-    "image": "images/f1831801-5028-47ff-8bcb-8a06ee0bbf2f.jpg",
+    "price": "199",
+    "image": "images/edfb16dd-d5ae-4f8d-a0a8-4e4b7f5443fe.jpg",
     "description": "🐚 東半殼扇貝｜大顆飽滿・鮮甜海味\n喜歡吃扇貝的朋友不能錯過！\n\n嚴選東半殼扇貝，單顆約 9～10cm，大尺寸看得見，扇貝肉厚實飽滿，口感鮮嫩，帶有自然海洋鮮甜。\n\n保留半殼設計，不需要另外處理貝殼，料理方便又美觀，在家也能輕鬆做出餐廳級海鮮料理！\n\n商品特色\n・單顆約 9～10cm，大尺寸規格\n・扇貝肉厚實飽滿，鮮甜可口\n・半殼設計，料理方便\n・適合家庭料理、聚餐及宴客\n\n建議料理方式\n🔥 蒜蓉烤扇貝：搭配蒜蓉醬，烤出濃郁香氣。\n♨️ 清蒸扇貝：保留自然鮮甜，簡單就好吃。\n🍳 香煎扇貝：煎至表面微金黃，香氣十足。\n🍲 焗烤扇貝：加上起司或奶油，增添濃郁風味。\n\n商品規格\n* 商品名稱：東半殼扇貝\n* 單顆尺寸：約 9～10cm\n* 包裝規格：每袋 5 顆\n* 保存方式：冷凍保存\n\n儷鮮嚴選｜把新鮮好料帶回家，讓每一餐都吃得滿足！",
     "options": [],
     "images": [
       "images/4a443656-cdd3-4a8b-8766-c7c17fec3756.jpg"
     ],
-    "sold_out": true
+    "sold_out": false
   }
 ]
