@@ -635,20 +635,6 @@
     "price": "155"
   },
   {
-    "id": "p-a5101e26-1259-4a55-a516-f923d1f5a786",
-    "pageId": "0e947316-0c89-4081-b9e1-764e4d2cb900",
-    "name": "日本生食級干貝",
-    "category": "海鮮｜貝類",
-    "image": "images/226204c3-c775-466d-8b76-ccaaa1152ce0.jpg",
-    "description": "小編最愛～ 干貝真的太好吃了😋\n烤煎煮湯樣樣宜",
-    "spec": "1000g／盒",
-    "price": "2300",
-    "images": [
-      "images/20cd3747-db74-4367-8af1-c718c1921861.jpg"
-    ],
-    "sold_out": true
-  },
-  {
     "id": "p-37dfcdf9-76ff-439f-9af8-590e7fc8fed0",
     "pageId": "9e63bf64-9f4a-4d2c-a6fe-d3829d2bbc43",
     "name": "帶皮豬五花肉條",
@@ -865,16 +851,18 @@
   {
     "pageId": "01ad3bd9-abf3-462b-83e9-288e820f7e2f",
     "id": "p-b193998a-acaf-4e43-87a8-d0750b1f7bd1",
-    "name": "冷凍生食級干貝",
+    "name": "日本北海道冷凍生食級干貝5S",
     "category": "海鮮｜貝類",
     "spec": "500g／盒",
     "price": "880",
-    "image": "images/5db6907b-c367-4d54-aa85-f7ced1e5120e.jpg",
+    "image": "images/aac96e40-f829-4530-b56a-da696d7c412d.jpg",
     "images": [
-      "images/1dea294f-44b2-4c0a-aa90-1ee5c332af25.jpg",
-      "images/1aecb8cc-0d1e-4567-82ab-0eda8a025213.jpg"
+      "images/d3a82b35-3a43-4998-9b84-556501dad0c8.jpg",
+      "images/47212fdb-dab8-440e-9df9-9ba7c2094246.jpg"
     ],
-    "sold_out": true
+    "sold_out": false,
+    "options": [],
+    "description": "【日本北海道 5S 生食級干貝】\n\n來自日本北海道的鮮甜海味！\n\n嚴選北海道 5S 規格干貝，顆顆厚實飽滿，肉質細緻 Q 彈，帶有自然鮮甜的海洋風味\n\n不論是退冰後製作干貝刺身，或是搭配奶油香煎、燒烤料理，都能呈現不同層次的美味\n\n商品特色：\n・日本北海道產\n・5S 特級規格\n・生食級干貝\n・肉質厚實、鮮甜 Q 彈\n・適合刺身、香煎、燒烤等料理\n\n【商品規格】\n商品名稱：日本北海道 5S 生食級干貝\n商品規格：500g／盒\n產地：日本北海道\n保存方式：冷凍保存\n\n【料理建議】\n食用前請依產品標示方式冷藏解凍，解凍後盡快食用，避免反覆冷凍解凍\n\n儷鮮嚴選｜精選好食材，讓每一餐都值得期待"
   },
   {
     "pageId": "6290b1d6-344f-4fb8-9f10-ed8863e3b686",
